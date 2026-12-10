@@ -12,7 +12,7 @@ Les fiches sont dans le dossier [`fiches/`](fiches/), une par fichier, classées
 
 ## Un wiki communautaire
 
-Corrections, mises à jour après une nouvelle version d'Atmosphère ou de Hekate, nouvelles fiches : toutes les contributions sont les bienvenues et relues avant publication. Lisez [CONTRIBUTING.md](CONTRIBUTING.md), ou [signalez simplement une erreur](../../issues/new?template=erreur.yml).
+Corrections, mises à jour après une nouvelle version d'Atmosphère ou de Hekate, nouvelles fiches : toutes les contributions sont les bienvenues et relues avant publication. Lisez [CONTRIBUTING.md](CONTRIBUTING.md), [signalez simplement une erreur](../../issues/new?template=erreur.yml), ou passez par le [formulaire du site](https://switch.zap-info.com/contribuer.html), sans compte GitHub.
 
 ## Schémas techniques
 

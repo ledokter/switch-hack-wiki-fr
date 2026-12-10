@@ -2,11 +2,12 @@
 
 Ce wiki est communautaire : chacun peut corriger une fiche, la mettre à jour après une nouvelle version d'Atmosphère ou de Hekate, ou proposer une nouvelle fiche. Chaque proposition est **relue avant publication**. Une fois acceptée, elle est publiée automatiquement sur [switch.zap-info.com/wiki/](https://switch.zap-info.com/wiki/), généralement dans l'heure.
 
-## Trois façons de contribuer
+## Quatre façons de contribuer
 
-1. **Signaler une erreur** : ouvrez une [issue « Erreur dans une fiche »](../../issues/new?template=erreur.yml). Pas besoin de savoir utiliser Git.
-2. **Corriger une fiche** : sur GitHub, ouvrez le fichier dans `fiches/`, cliquez sur le crayon (« Edit »), faites la modification, puis « Propose changes ». GitHub crée la proposition (*pull request*) pour vous. Le lien « Modifier cette fiche sur GitHub » en bas de chaque fiche du site y mène directement.
-3. **Proposer une nouvelle fiche** : ouvrez d'abord une [issue « Nouvelle fiche »](../../issues/new?template=nouvelle-fiche.yml) pour vérifier qu'elle n'existe pas déjà, puis créez le fichier `fiches/nom-de-la-fiche.md`.
+1. **Sans compte GitHub** : utilisez le [formulaire de contribution du site](https://switch.zap-info.com/contribuer.html). Votre proposition arrive ici sous forme d'issue (étiquette « via le site »).
+2. **Signaler une erreur** : ouvrez une [issue « Erreur dans une fiche »](../../issues/new?template=erreur.yml). Pas besoin de savoir utiliser Git.
+3. **Corriger une fiche** : sur GitHub, ouvrez le fichier dans `fiches/`, cliquez sur le crayon (« Edit »), faites la modification, puis « Propose changes ». GitHub crée la proposition (*pull request*) pour vous. Le lien « Modifier cette fiche sur GitHub » en bas de chaque fiche du site y mène directement.
+4. **Proposer une nouvelle fiche** : ouvrez d'abord une [issue « Nouvelle fiche »](../../issues/new?template=nouvelle-fiche.yml) pour vérifier qu'elle n'existe pas déjà, puis créez le fichier `fiches/nom-de-la-fiche.md`.
 
 ## Les règles éditoriales
 

@@ -1,0 +1,32 @@
+name: Nouvelle fiche
+description: Proposer un sujet de fiche qui manque au wiki.
+labels: ["nouvelle fiche"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: La question à laquelle répond la fiche
+      description: Une seule question, formulée comme la taperait quelqu'un dans un moteur de recherche.
+    validations:
+      required: true
+  - type: dropdown
+    id: rubrique
+    attributes:
+      label: Rubrique
+      options: ["Comprendre", "Installer et entretenir", "Utiliser", "Dépannage", "Matériel"]
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources primaires
+      description: Documentation officielle ou guides de référence sur lesquels la fiche s'appuiera.
+    validations:
+      required: true
+  - type: checkboxes
+    id: regles
+    attributes:
+      label: Règles
+      options:
+        - label: La fiche ne traite pas de l'obtention de jeux (boutiques de titres, ROM, téléchargements).
+          required: true

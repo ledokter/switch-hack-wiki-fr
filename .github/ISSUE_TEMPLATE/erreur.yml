@@ -1,0 +1,36 @@
+name: Erreur dans une fiche
+description: Une information fausse, périmée ou imprécise dans une fiche du wiki.
+labels: ["erreur"]
+body:
+  - type: input
+    id: fiche
+    attributes:
+      label: Fiche concernée
+      description: Adresse de la page, par exemple https://switch.zap-info.com/wiki/erreur-fss0.html
+    validations:
+      required: true
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Ce qui est faux ou périmé
+      description: Citez la phrase concernée.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Ce qu'il faudrait écrire
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Lien vers la documentation officielle, une note de version ou un guide de référence qui le confirme.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions concernées (facultatif)
+      description: Atmosphère, Hekate, système de la console…

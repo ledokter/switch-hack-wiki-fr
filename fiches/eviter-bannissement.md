@@ -7,7 +7,7 @@ seo: "Éviter le ban Switch : DNS-MITM et Exosphère (fin de 90DNS)"
 ordre: 30
 ---
 
-Nintendo peut bannir une console qui se connecte à ses serveurs avec des traces de modification. Le risque se maîtrise avec deux protections et quelques règles.
+Nintendo peut bannir une console qui se connecte à ses serveurs avec des traces de modification. Deux protections et quelques règles réduisent fortement ce risque, sans jamais l'annuler : Nintendo fait évoluer sa détection sans préavis.
 
 ## Protection 1 : bloquer les serveurs Nintendo avec DNS-MITM
 Atmosphère intègre un blocage qui redirige les adresses des serveurs Nintendo vers nulle part. Sur l'emuNAND, il est **actif par défaut**. Ne le désactivez pas : le message « connexion impossible » sur l'emuNAND est le comportement voulu.

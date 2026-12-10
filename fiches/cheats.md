@@ -2,7 +2,7 @@
 titre: "Cheats sur Switch : fonctionnement, activation et risques"
 court: "Cheats et risques"
 rubrique: "Utiliser"
-desc: "Utiliser les cheats sur une Switch pucée avec le moteur d'Atmosphère et EdiZon-SE, et les précautions pour ne pas se faire bannir."
+desc: "Utiliser les cheats sur une Switch pucée avec le moteur d'Atmosphère et EdiZon-SE, et les précautions pour limiter le risque de bannissement."
 seo: "Cheats Switch avec EdiZon-SE : installation et risques"
 source: "Switch:Cheats"
 ordre: 130

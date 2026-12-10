@@ -24,7 +24,7 @@ blank_prodinfo_emummc=1
 > [!WARNING]
 > Ne mettez jamais `blank_prodinfo_sysmmc=1` : le système d'origine ne pourrait plus se connecter normalement.
 
-## Les règles d'usage pour ne pas être banni
+## Les règles d'usage pour limiter le risque de bannissement
 - **Sur la sysNAND** : rien de non officiel, jamais d'Atmosphère. C'est elle qui va en ligne.
 - **Sur l'emuNAND** : jamais de compte Nintendo lié, jamais d'eShop ni de jeu en ligne.
 - **Les cheats** uniquement hors ligne : voir [Cheats et risques](cheats.html).
